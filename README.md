@@ -6,7 +6,7 @@
 - `docker-compose.override.yml` — 公式の開発用 Docker にポートを足したもの
 - `scripts/translate_po_gemma.py` — 未訳エントリをローカルLLM（gemma4）で訳し、プレースホルダ不一致を不採用にする翻訳スクリプト
 
-本家への翻訳提案は mySociety の方針どおり Transifex 経由が正式ルートです。あわせて本家へ Pull Request #9527 を出しています。本家に取り込まれた分は本家の翻訳が正となり、本リポジトリは差分の保守にとどめます。
+本家への翻訳提案は mySociety の方針どおり Transifex 経由が正式ルートです。本家へ Pull Request #9527 を出したところ、この方針どおり Transifex から入れるよう案内されてクローズしたため、Transifex の日本語チームへの参加を依頼しています。本家に取り込まれた分は本家の翻訳が正となり、本リポジトリは差分の保守にとどめます。
 
 **本リポジトリは mySociety および Alaveteli プロジェクトとは無関係の非公式なものです。** 日本の情報公開法・各自治体の情報公開条例に沿った運用は、導入する団体の責任で行ってください。
 
@@ -30,7 +30,7 @@ cd alaveteli-jp
 
 ## 解説記事
 
-- 導入と日本語化の実録: https://katsushi2441.github.io/vwork/articles/2026-09-07-alaveteli-japanese-guide.html
+- 導入と日本語化の実録: https://exbridge.jp/vibeblog/2026-09-07-alaveteli-japanese-guide.html
 
 ## ライセンス
 

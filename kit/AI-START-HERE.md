@@ -5,11 +5,11 @@
 ## 進める順番
 
 1. `01-構築手順書.md` を最初から最後まで読む
-2. `docker compose version`・空きメモリ・ポート（既定 3000。本キットの override は 18383）を確認する
+2. `docker compose version`・空きメモリ・ポート（既定 3000。本キットの override は 18383。ほかに 6432・1080 も使う）を確認する
 3. `./docker/setup` を実行する（イメージ構築・gem・DB。10〜20分）
 4. `config/general.yml`（実体は `config/general-alavetelitheme.yml`）の `AVAILABLE_LOCALES: 'ja en'` `DEFAULT_LOCALE: 'ja'` `SITE_NAME` `DOMAIN` を設定する
 5. `./docker/server` で起動し、トップが**日本語で**表示されることを画面で確認する。英語のままなら `docker compose restart app sidekiq`
-6. 管理画面（`/admin`）で行政機関（public body）を1件以上登録し、`/select_authority` から請求フォームに進めることを確認してから完了報告する
+6. 管理画面（`/admin`。入り方は手順書の 4.）で行政機関（public body）を1件以上登録し、`/select_authority` から請求フォームに進めることを確認してから完了報告する
 7. メール（請求の送信・回答の受信）は SMTP/IMAP の設定と MX が要る。開発環境の smtp コンテナはダミーなので、その旨を明記して報告する
 
 ## 絶対に守ること

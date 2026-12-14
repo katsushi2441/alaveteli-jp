@@ -1,5 +1,13 @@
 # alaveteli-jp: 日本語ロケール検証用。ポートは 18383（3000 は他サービスが使用中）
+# db（PostgreSQL・開発用の固定パスワード）と smtp（MailHog の画面）は、
+# 公式の compose のままだと全インターフェースに公開されるため、127.0.0.1 だけで受ける。
 services:
   app:
     ports: !override
       - "18383:3000"
+  db:
+    ports: !override
+      - "127.0.0.1:6432:5432"
+  smtp:
+    ports: !override
+      - "127.0.0.1:1080:8025"
